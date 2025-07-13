@@ -1,6 +1,6 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { HelmetProvider } from 'react-helmet-async';
+import { HelmetProvider } from '@dr.pogodin/react-helmet';
 import { createGlobalStyle } from 'styled-components';
 import { ThemeProvider } from './theme/ThemeProvider';
 import { Layout } from './components/layout/Layout';
