@@ -278,7 +278,7 @@ export const ContactPage: React.FC = () => {
         <Container>
           <PageTitle>Contact Us</PageTitle>
           <PageDescription>
-            Get in touch with our team for quotes, product information, 
+            Get in touch with our team for product information 
             or any questions about our building materials and services.
           </PageDescription>
         </Container>
@@ -291,8 +291,7 @@ export const ContactPage: React.FC = () => {
               <h2>Get in Touch</h2>
               <p>
                 We're here to help you with all your building material needs. 
-                Contact us today to discuss your project requirements or to get a 
-                customized quote for your specific needs.
+                Contact us today to discuss your project requirements and learn more about our products.
               </p>
 
               {siteConfig && (
@@ -476,7 +475,7 @@ export const ContactPage: React.FC = () => {
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d462560.6827486208!2d54.89733877303754!3d25.07725051825826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f43496ad9c645%3A0xbde66e5084295162!2sDubai%20-%20United%20Arab%20Emirates!5e0!3m2!1sen!2sus!4v1642676394444!5m2!1sen!2sus"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="APEX Gulf Building Location"
+              title="RaVenisa Location"
             />
           </MapContainer>
         </Container>

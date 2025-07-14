@@ -1,4 +1,4 @@
-# APEX Gulf Building - Building Materials E-Commerce Website
+# RaVenisa - Building Materials E-Commerce Website
 
 A modern React TypeScript website for building materials and construction tools, built with Vite and featuring a contemporary design with dark/light theme support.
 

@@ -5,9 +5,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 import { Container, Section, Grid } from '../components/common/Layout';
 import { Button } from '../components/common/Button';
-import { ProductCard } from '../components/common/ProductCard';
 import { CategoryCard } from '../components/common/CategoryCard';
-import { useHeroSlides, useFeaturedProducts, useFeaturedCategories, useFeatures, useFeaturedBrands } from '../hooks/useApi';
+import { useHeroSlides, useFeaturedCategories, useFeatures, useFeaturedBrands } from '../hooks/useApi';
 
 const HeroSection = styled.section`
   position: relative;
@@ -27,8 +26,9 @@ const HeroSlide = styled(motion.div)<{ backgroundImage: string }>`
   right: 0;
   bottom: 0;
   background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url(${({ backgroundImage }) => backgroundImage});
-  background-size: cover;
-  background-position: center;
+  background-size: 100% 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
   display: flex;
   align-items: center;
 `;
@@ -214,7 +214,6 @@ export const HomePage: React.FC = () => {
   const navigate = useNavigate();
   
   const { data: heroSlides = [] } = useHeroSlides();
-  const { data: featuredProducts = [] } = useFeaturedProducts();
   const { data: featuredCategories = [] } = useFeaturedCategories();
   const { data: features = [] } = useFeatures();
   const { data: featuredBrands = [] } = useFeaturedBrands();
@@ -327,7 +326,7 @@ export const HomePage: React.FC = () => {
       {/* Features Section */}
       <Section>
         <Container>
-          <SectionTitle>Why Choose APEX Gulf Building?</SectionTitle>
+          <SectionTitle>Why Choose RaVenisa?</SectionTitle>
           <SectionDescription>
             We provide the highest quality building materials and exceptional service 
             to construction professionals across the UAE.
@@ -377,34 +376,6 @@ export const HomePage: React.FC = () => {
               onClick={() => navigate('/categories')}
             >
               View All Categories
-              <ArrowRight size={20} />
-            </Button>
-          </ViewAllButton>
-        </Container>
-      </Section>
-
-      {/* Featured Products */}
-      <Section>
-        <Container>
-          <SectionTitle>Featured Products</SectionTitle>
-          <SectionDescription>
-            Discover our most popular and highly-rated products from leading brands.
-          </SectionDescription>
-          <Grid columns={3} gap="2rem">
-            {featuredProducts.slice(0, 6).map((product) => (
-              <ProductCard
-                key={product.id}
-                product={product}
-              />
-            ))}
-          </Grid>
-          <ViewAllButton>
-            <Button
-              variant="outline"
-              size="lg"
-              onClick={() => navigate('/products')}
-            >
-              View All Products
               <ArrowRight size={20} />
             </Button>
           </ViewAllButton>

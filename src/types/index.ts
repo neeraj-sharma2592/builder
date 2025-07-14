@@ -2,7 +2,7 @@ export interface Product {
   id: string;
   name: string;
   description: string;
-  price: number;
+  price?: number;
   image: string;
   category: string;
   brand: string;
@@ -68,7 +68,7 @@ export interface SiteConfig {
   tagline: string;
   logo: string;
   contactInfo: ContactInfo;
-  socialLinks: {
+  socialLinks?: {
     facebook?: string;
     twitter?: string;
     instagram?: string;

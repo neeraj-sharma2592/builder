@@ -172,15 +172,24 @@ export const ProductsPage: React.FC = () => {
   const filteredProducts = products.filter(product => {
     if (filters.inStock && !product.inStock) return false;
     if (filters.brands.length > 0 && !filters.brands.includes(product.brand)) return false;
-    if (product.price < filters.priceRange.min || product.price > filters.priceRange.max) return false;
+    // Skip price filtering if product doesn't have a price or filtering is disabled
+    if (product.price && (product.price < filters.priceRange.min || product.price > filters.priceRange.max)) return false;
     return true;
   });
 
   const sortedProducts = [...filteredProducts].sort((a, b) => {
     switch (sortBy) {
       case 'price-low':
+        // Products without price go to the end
+        if (!a.price && !b.price) return 0;
+        if (!a.price) return 1;
+        if (!b.price) return -1;
         return a.price - b.price;
       case 'price-high':
+        // Products without price go to the end
+        if (!a.price && !b.price) return 0;
+        if (!a.price) return 1;
+        if (!b.price) return -1;
         return b.price - a.price;
       case 'name':
         return a.name.localeCompare(b.name);
@@ -280,8 +289,6 @@ export const ProductsPage: React.FC = () => {
                     onChange={(e) => setSortBy(e.target.value)}
                   >
                     <option value="name">Sort by Name</option>
-                    <option value="price-low">Price: Low to High</option>
-                    <option value="price-high">Price: High to Low</option>
                   </SortSelect>
                   
                   <ViewToggle>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import styled from 'styled-components';
-import { Facebook, Twitter, Instagram, Linkedin, Phone, Mail, MapPin, Clock } from 'lucide-react';
+import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 import { Container, FlexBox, Grid } from '../common/Layout';
 import { useSiteConfig } from '../../hooks/useApi';
 
@@ -112,31 +112,6 @@ const CategoryLink = styled.li`
   }
 `;
 
-const SocialLinks = styled.div`
-  display: flex;
-  gap: ${({ theme }) => theme.spacing.sm};
-  margin-top: ${({ theme }) => theme.spacing.md};
-`;
-
-const SocialLink = styled.a`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 40px;
-  height: 40px;
-  background: rgba(255, 255, 255, 0.1);
-  color: rgba(255, 255, 255, 0.8);
-  border-radius: ${({ theme }) => theme.borderRadius.md};
-  text-decoration: none;
-  transition: all 0.2s;
-  
-  &:hover {
-    background: ${({ theme }) => theme.colors.primary};
-    color: ${({ theme }) => theme.colors.white};
-    transform: translateY(-2px);
-  }
-`;
-
 const PaymentMethods = styled.div`
   margin-top: ${({ theme }) => theme.spacing.md};
   
@@ -185,40 +160,18 @@ export const Footer: React.FC = () => {
               <FooterLogo>
                 <img 
                   src={siteConfig?.logo || '/images/logo.png'} 
-                  alt={siteConfig?.siteName || 'APEX Gulf Building'}
+                  alt={siteConfig?.siteName || 'RaVenisa'}
                   onError={(e) => {
                     e.currentTarget.style.display = 'none';
                   }}
                 />
-                <div>{siteConfig?.siteName || 'APEX Gulf Building'}</div>
+                <div>{siteConfig?.siteName || 'RaVenisa'}</div>
               </FooterLogo>
               <FooterDescription>
                 {siteConfig?.tagline || 'Premium Construction Material Hub in Dubai'}. 
                 We provide high-quality building materials and tools from leading brands 
                 to construction professionals across the UAE.
               </FooterDescription>
-              <SocialLinks>
-                {siteConfig?.socialLinks?.facebook && (
-                  <SocialLink href={siteConfig.socialLinks.facebook} target="_blank" rel="noopener noreferrer">
-                    <Facebook size={20} />
-                  </SocialLink>
-                )}
-                {siteConfig?.socialLinks?.twitter && (
-                  <SocialLink href={siteConfig.socialLinks.twitter} target="_blank" rel="noopener noreferrer">
-                    <Twitter size={20} />
-                  </SocialLink>
-                )}
-                {siteConfig?.socialLinks?.instagram && (
-                  <SocialLink href={siteConfig.socialLinks.instagram} target="_blank" rel="noopener noreferrer">
-                    <Instagram size={20} />
-                  </SocialLink>
-                )}
-                {siteConfig?.socialLinks?.linkedin && (
-                  <SocialLink href={siteConfig.socialLinks.linkedin} target="_blank" rel="noopener noreferrer">
-                    <Linkedin size={20} />
-                  </SocialLink>
-                )}
-              </SocialLinks>
             </FooterSection>
 
             <FooterSection>
@@ -287,7 +240,7 @@ export const Footer: React.FC = () => {
         <Container>
           <FlexBox justify="between" align="center">
             <div>
-              © {new Date().getFullYear()} {siteConfig?.siteName || 'APEX Gulf Building'}. 
+              © {new Date().getFullYear()} {siteConfig?.siteName || 'RaVenisa'}. 
               All rights reserved.
             </div>
             <div>

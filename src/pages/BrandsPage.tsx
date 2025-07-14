@@ -28,27 +28,51 @@ const PageDescription = styled.p`
   margin: 0 auto;
 `;
 
-const BrandCard = styled.div`
+const BrandCard = styled.div<{ $logoUrl?: string }>`
   background: ${({ theme }) => theme.colors.surface};
+  background-image: ${({ $logoUrl }) => $logoUrl ? `url(${$logoUrl})` : 'none'};
+  background-size: 120px auto;
+  background-repeat: no-repeat;
+  background-position: center bottom 40px;
+  position: relative;
   border-radius: ${({ theme }) => theme.borderRadius.lg};
   padding: ${({ theme }) => theme.spacing.xl};
+  padding-bottom: 80px;
   border: 1px solid ${({ theme }) => theme.colors.border};
   text-align: center;
   transition: all 0.3s ease;
+  min-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  
+  /* Add overlay for better text readability */
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: ${({ theme }) => theme.borderRadius.lg};
+    z-index: 1;
+    transition: all 0.3s ease;
+  }
   
   &:hover {
     transform: translateY(-5px);
     box-shadow: ${({ theme }) => theme.shadows.lg};
+    
+    &::before {
+      background: rgba(255, 255, 255, 0.4);
+    }
   }
-`;
-
-const BrandLogo = styled.img`
-  max-width: 150px;
-  max-height: 80px;
-  width: auto;
-  height: auto;
-  margin: 0 auto ${({ theme }) => theme.spacing.md};
-  display: block;
+  
+  > * {
+    position: relative;
+    z-index: 2;
+  }
 `;
 
 const BrandName = styled.h3`
@@ -69,23 +93,6 @@ const BrandActions = styled.div`
   gap: ${({ theme }) => theme.spacing.sm};
   justify-content: center;
   flex-wrap: wrap;
-`;
-
-const FeaturedBadge = styled.span`
-  position: absolute;
-  top: ${({ theme }) => theme.spacing.sm};
-  right: ${({ theme }) => theme.spacing.sm};
-  background: ${({ theme }) => theme.colors.primary};
-  color: ${({ theme }) => theme.colors.white};
-  padding: ${({ theme }) => theme.spacing.xs} ${({ theme }) => theme.spacing.sm};
-  border-radius: ${({ theme }) => theme.borderRadius.md};
-  font-size: ${({ theme }) => theme.fontSizes.xs};
-  font-weight: 600;
-  text-transform: uppercase;
-`;
-
-const BrandCardContainer = styled.div`
-  position: relative;
 `;
 
 const BrandStats = styled.div`
@@ -126,20 +133,10 @@ const BrandSection = styled.div`
 export const BrandsPage: React.FC = () => {
   const navigate = useNavigate();
   const { data: brands = [], isLoading } = useBrands();
-  const [logoErrors, setLogoErrors] = React.useState<Record<string, boolean>>({});
 
   const handleViewProducts = (brandName: string) => {
     navigate(`/products?brand=${encodeURIComponent(brandName)}`);
   };
-
-  const handleLogoError = (brandId: string) => {
-    if (!logoErrors[brandId]) {
-      setLogoErrors(prev => ({ ...prev, [brandId]: true }));
-    }
-  };
-
-  const featuredBrands = brands.filter(brand => brand.featured);
-  const otherBrands = brands.filter(brand => !brand.featured);
 
   if (isLoading) {
     return (
@@ -171,93 +168,44 @@ export const BrandsPage: React.FC = () => {
               <span className="label">Trusted Brands</span>
             </div>
             <div className="stat">
-              <span className="number">{featuredBrands.length}</span>
-              <span className="label">Featured Partners</span>
-            </div>
-            <div className="stat">
               <span className="number">15+</span>
               <span className="label">Years Experience</span>
             </div>
           </BrandStats>
 
-          {featuredBrands.length > 0 && (
-            <BrandSection>
-              <h2>Featured Partners</h2>
-              <Grid columns={3} gap="2rem">
-                {featuredBrands.map(brand => (
-                  <BrandCardContainer key={brand.id}>
-                    <BrandCard>
-                      <FeaturedBadge>Featured</FeaturedBadge>
-                      <BrandLogo 
-                        src={logoErrors[brand.id] ? 'https://via.placeholder.com/200x100/f3f4f6/9ca3af?text=Brand+Logo' : brand.logo}
-                        alt={brand.name}
-                        onError={() => handleLogoError(brand.id)}
-                      />
-                      <BrandName>{brand.name}</BrandName>
-                      <BrandDescription>{brand.description}</BrandDescription>
-                      <BrandActions>
-                        <Button
-                          variant="primary"
-                          size="sm"
-                          onClick={() => handleViewProducts(brand.name)}
-                        >
-                          View Products
-                        </Button>
-                        {brand.website && (
-                          <Button
-                            variant="outline"
-                            size="sm"
-                            onClick={() => window.open(brand.website, '_blank')}
-                          >
-                            <ExternalLink size={16} />
-                            Website
-                          </Button>
-                        )}
-                      </BrandActions>
-                    </BrandCard>
-                  </BrandCardContainer>
-                ))}
-              </Grid>
-            </BrandSection>
-          )}
-
-          {otherBrands.length > 0 && (
-            <BrandSection>
-              <h2>All Brands</h2>
-              <Grid columns={4} gap="2rem">
-                {otherBrands.map(brand => (
-                  <BrandCard key={brand.id}>
-                    <BrandLogo 
-                      src={logoErrors[brand.id] ? 'https://via.placeholder.com/200x100/f3f4f6/9ca3af?text=Brand+Logo' : brand.logo}
-                      alt={brand.name}
-                      onError={() => handleLogoError(brand.id)}
-                    />
-                    <BrandName>{brand.name}</BrandName>
-                    <BrandDescription>{brand.description}</BrandDescription>
-                    <BrandActions>
+          <BrandSection>
+            <h2>Our Brands</h2>
+            <Grid columns={4} gap="2rem">
+              {brands.map(brand => (
+                <BrandCard 
+                  key={brand.id}
+                  $logoUrl={brand.logo}
+                >
+                  <BrandName>{brand.name}</BrandName>
+                  <BrandDescription>{brand.description}</BrandDescription>
+                  <BrandActions>
+                    <Button
+                      variant="primary"
+                      size="sm"
+                      fullWidth
+                      onClick={() => handleViewProducts(brand.name)}
+                    >
+                      View Products
+                    </Button>
+                    {brand.website && (
                       <Button
-                        variant="primary"
+                        variant="ghost"
                         size="sm"
-                        fullWidth
-                        onClick={() => handleViewProducts(brand.name)}
+                        onClick={() => window.open(brand.website, '_blank')}
                       >
-                        View Products
+                        <ExternalLink size={16} />
                       </Button>
-                      {brand.website && (
-                        <Button
-                          variant="ghost"
-                          size="sm"
-                          onClick={() => window.open(brand.website, '_blank')}
-                        >
-                          <ExternalLink size={16} />
-                        </Button>
-                      )}
-                    </BrandActions>
-                  </BrandCard>
-                ))}
-              </Grid>
-            </BrandSection>
-          )}
+                    )}
+                  </BrandActions>
+                </BrandCard>
+              ))}
+            </Grid>
+          </BrandSection>
         </Container>
       </Section>
     </>

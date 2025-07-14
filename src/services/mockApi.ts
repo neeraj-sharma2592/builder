@@ -7,61 +7,61 @@ export const mockCategories: Category[] = [
     name: 'Power Tools',
     slug: 'power-tools',
     description: 'Professional power tools including rotary hammers, grinders, drills, and cutting equipment for construction and industrial applications',
-    image: 'https://via.placeholder.com/400x150/ff6b35/ffffff?text=Power+Tools',
+    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=200&fit=crop&crop=center',
     productCount: 6,
-    featured: true
+    featured: false
   },
   {
     id: '2',
     name: 'Hand Tools',
     slug: 'hand-tools',
     description: 'High-quality hand tools including pliers, screwdrivers, hammers, and utility knives for precision work and general applications',
-    image: 'https://via.placeholder.com/400x150/4a90e2/ffffff?text=Hand+Tools',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=200&fit=crop&crop=center',
     productCount: 4,
-    featured: true
+    featured: false
   },
   {
     id: '3',
     name: 'Safety Products',
     slug: 'safety-products',
     description: 'Complete range of personal protective equipment including helmets, gloves, safety shoes, and high-visibility clothing',
-    image: 'https://via.placeholder.com/400x150/f5a623/ffffff?text=Safety+Products',
+    image: 'https://plus.unsplash.com/premium_photo-1663091850265-30d2751576a7?w=400&h=200&fit=crop&crop=center',
     productCount: 4,
-    featured: true
+    featured: false
   },
   {
     id: '4',
     name: 'Plumbing Products',
     slug: 'plumbing-products',
     description: 'Comprehensive plumbing solutions including pipes, fittings, valves, and drainage systems for residential and commercial use',
-    image: 'https://via.placeholder.com/400x150/7ed321/ffffff?text=Plumbing+Products',
+    image: 'https://plus.unsplash.com/premium_photo-1683141384121-3ee034c93a8f?w=400&h=200&fit=crop&crop=center',
     productCount: 3,
-    featured: true
+    featured: false
   },
   {
     id: '5',
     name: 'Welding Products',
     slug: 'welding-products',
     description: 'Professional welding equipment including MIG welders, TIG torches, welding helmets, and accessories for metal fabrication',
-    image: 'https://via.placeholder.com/400x150/d0021b/ffffff?text=Welding+Products',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=200&fit=crop&crop=center',
     productCount: 3,
-    featured: true
+    featured: false
   },
   {
     id: '6',
     name: 'Adhesives And Lubricants',
     slug: 'adhesives-lubricants',
     description: 'Industrial adhesives, sealants, and lubricants for bonding, sealing, and maintenance applications',
-    image: 'https://via.placeholder.com/400x150/bd10e0/ffffff?text=Adhesives+%26+Lubricants',
+    image: 'https://images.unsplash.com/photo-1731694405783-299666a28e34?w=400&h=200&fit=crop&crop=center',
     productCount: 2,
-    featured: true
+    featured: false
   },
   {
     id: '7',
     name: 'Hardware And Sanitary',
     slug: 'hardware-sanitary',
     description: 'Bathroom and kitchen fixtures including faucets, shower systems, sinks, and sanitary hardware',
-    image: 'https://via.placeholder.com/400x150/50e3c2/ffffff?text=Hardware+%26+Sanitary',
+    image: 'https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=400&h=200&fit=crop&crop=center',
     productCount: 3,
     featured: false
   },
@@ -70,7 +70,7 @@ export const mockCategories: Category[] = [
     name: 'Paint Supplies',
     slug: 'paint-supplies',
     description: 'Complete painting solutions including primers, paints, brushes, rollers, and surface preparation products',
-    image: 'https://via.placeholder.com/400x150/b8e986/ffffff?text=Paint+Supplies',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=200&fit=crop&crop=center',
     productCount: 2,
     featured: false
   },
@@ -79,7 +79,7 @@ export const mockCategories: Category[] = [
     name: 'Electrical Products',
     slug: 'electrical-products',
     description: 'Electrical supplies including cables, circuit breakers, switches, and wiring accessories for electrical installations',
-    image: 'https://via.placeholder.com/400x150/f8e71c/000000?text=Electrical+Products',
+    image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&h=200&fit=crop&crop=center',
     productCount: 2,
     featured: false
   },
@@ -88,7 +88,7 @@ export const mockCategories: Category[] = [
     name: 'Waterproofing Products',
     slug: 'waterproofing-products',
     description: 'Professional waterproofing solutions including membranes, sealants, and coatings for building protection',
-    image: 'https://via.placeholder.com/400x150/9013fe/ffffff?text=Waterproofing+Products',
+    image: 'https://images.unsplash.com/photo-1581833971358-2c8b550f87b3?w=400&h=200&fit=crop&crop=center',
     productCount: 1,
     featured: false
   }
@@ -100,12 +100,11 @@ export const mockProducts: Product[] = [
     id: '1',
     name: 'Bosch GBH 5-40 DCE Professional SDS-MAX Rotary Hammer',
     description: 'The Fast All-Rounder with Vibration Control. Equipped with a 1150 W motor and powerful hammer mechanism for fastest drilling rate in its class.',
-    price: 899.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GBH+5-40+DCE',
+    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Power': '1150W',
       'Impact Energy': '8.8J',
@@ -116,19 +115,18 @@ export const mockProducts: Product[] = [
       'Chiseling Vibration': '8 m/s²'
     },
     gallery: [
-      'https://via.placeholder.com/400x400/ff6b35/ffffff?text=Bosch+GBH+5-40+DCE',
-      'https://via.placeholder.com/400x400/ff6b35/ffffff?text=Bosch+GBH+5-40+DCE+Side',
-      'https://via.placeholder.com/400x400/ff6b35/ffffff?text=Bosch+GBH+5-40+DCE+Detail'
+      'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=400&fit=crop&crop=center',
+      'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=400&fit=crop&crop=center',
+      'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=400&fit=crop&crop=center'
     ]
   },
   {
     id: '2',
     name: 'Bosch GAS 12-25 PL Professional Wet Dry Vacuum',
     description: 'Professional wet and dry vacuum cleaner with powerful suction for construction and workshop use',
-    price: 299.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GAS+12-25+PL',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
     featured: false,
     specifications: {
@@ -142,12 +140,11 @@ export const mockProducts: Product[] = [
     id: '3',
     name: 'Bosch GBH 180 Li Cordless Rotary Hammer',
     description: 'Lightweight cordless rotary hammer for drilling and chiseling applications',
-    price: 399.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GBH+180+Li',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Voltage': '18V',
       'Chuck Type': 'SDS-Plus',
@@ -159,10 +156,9 @@ export const mockProducts: Product[] = [
     id: '4',
     name: 'Bosch GBL 620 Professional Air Blower',
     description: 'Powerful air blower for cleaning work areas and removing debris',
-    price: 159.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GBL+620',
+    image: 'https://images.unsplash.com/photo-1504148455328-c376907d081c?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
     featured: false,
     specifications: {
@@ -176,10 +172,9 @@ export const mockProducts: Product[] = [
     id: '5',
     name: 'Bosch GCO 220 Professional Cut-Off Machine',
     description: 'Heavy-duty cut-off machine for cutting metal and masonry materials',
-    price: 249.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GCO+220',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
     featured: false,
     specifications: {
@@ -193,10 +188,9 @@ export const mockProducts: Product[] = [
     id: '6',
     name: 'Bosch GGS 28 C Professional Straight Grinder',
     description: 'Precision straight grinder for detailed grinding and polishing work',
-    price: 189.99,
-    image: 'https://via.placeholder.com/400x300/ff6b35/ffffff?text=Bosch+GGS+28+C',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'power-tools',
-    brand: 'Bosch',
+    brand: 'BOSCH',
     inStock: true,
     featured: false,
     specifications: {
@@ -212,12 +206,11 @@ export const mockProducts: Product[] = [
     id: '7',
     name: 'Stanley FatMax Pro Utility Knife',
     description: 'Heavy-duty utility knife with ergonomic design and retractable blade',
-    price: 29.99,
-    image: 'https://via.placeholder.com/400x300/4a90e2/ffffff?text=Stanley+FatMax+Knife',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'hand-tools',
-    brand: 'Stanley',
+    brand: 'STANLEY',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Blade Type': 'Retractable',
       'Handle Material': 'Bi-material',
@@ -229,10 +222,9 @@ export const mockProducts: Product[] = [
     id: '8',
     name: 'Stanley Combination Pliers Set',
     description: 'Professional grade combination pliers for gripping and cutting applications',
-    price: 45.99,
-    image: 'https://via.placeholder.com/400x300/4a90e2/ffffff?text=Stanley+Pliers',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'hand-tools',
-    brand: 'Stanley',
+    brand: 'STANLEY',
     inStock: true,
     featured: false,
     specifications: {
@@ -246,10 +238,9 @@ export const mockProducts: Product[] = [
     id: '9',
     name: 'Stanley Screwdriver Set Professional',
     description: 'Complete set of precision screwdrivers for various applications',
-    price: 39.99,
-    image: 'https://via.placeholder.com/400x300/4a90e2/ffffff?text=Stanley+Screwdrivers',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'hand-tools',
-    brand: 'Stanley',
+    brand: 'STANLEY',
     inStock: true,
     featured: false,
     specifications: {
@@ -263,10 +254,9 @@ export const mockProducts: Product[] = [
     id: '10',
     name: 'Stanley Claw Hammer',
     description: 'Professional claw hammer with steel handle for durability and balance',
-    price: 34.99,
-    image: '/images/products/stanley-hammer.jpg',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'hand-tools',
-    brand: 'Stanley',
+    brand: 'STANLEY',
     inStock: true,
     featured: false,
     specifications: {
@@ -282,12 +272,11 @@ export const mockProducts: Product[] = [
     id: '11',
     name: '3M Safety Helmet Hard Hat',
     description: 'Industrial safety helmet with adjustable suspension system for maximum protection',
-    price: 45.99,
-    image: '/images/products/3m-safety-helmet.jpg',
+    image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=400&h=300&fit=crop&crop=center',
     category: 'safety-products',
-    brand: '3M',
+    brand: 'SIKA',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Material': 'HDPE',
       'Suspension': '4-Point',
@@ -299,10 +288,9 @@ export const mockProducts: Product[] = [
     id: '12',
     name: '3M Safety Gloves Cut Resistant',
     description: 'High-performance cut-resistant gloves for handling sharp materials',
-    price: 19.99,
-    image: '/images/products/3m-safety-gloves.jpg',
+    image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=400&h=300&fit=crop&crop=center',
     category: 'safety-products',
-    brand: '3M',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -316,10 +304,9 @@ export const mockProducts: Product[] = [
     id: '13',
     name: '3M High Visibility Safety Jacket',
     description: 'Reflective safety jacket for enhanced visibility in low-light conditions',
-    price: 29.99,
-    image: '/images/products/3m-safety-jacket.jpg',
+    image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=400&h=300&fit=crop&crop=center',
     category: 'safety-products',
-    brand: '3M',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -333,12 +320,11 @@ export const mockProducts: Product[] = [
     id: '14',
     name: '3M Safety Shoes Steel Toe',
     description: 'Protective safety shoes with steel toe cap and anti-slip sole',
-    price: 89.99,
-    image: '/images/products/3m-safety-shoes.jpg',
+    image: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?w=400&h=300&fit=crop&crop=center',
     category: 'safety-products',
-    brand: '3M',
+    brand: 'SIKA',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Toe Protection': 'Steel',
       'Sole Type': 'Anti-slip',
@@ -352,10 +338,9 @@ export const mockProducts: Product[] = [
     id: '15',
     name: 'PVC Pipe System 110mm',
     description: 'High-quality PVC pipes for drainage and sewerage applications',
-    price: 15.99,
-    image: '/images/products/pvc-pipe-110mm.jpg',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'plumbing-products',
-    brand: 'Generic',
+    brand: 'TUF-FIX',
     inStock: true,
     featured: false,
     specifications: {
@@ -369,10 +354,9 @@ export const mockProducts: Product[] = [
     id: '16',
     name: 'Pipe Fittings Elbow 90°',
     description: 'Durable pipe fittings for connecting pipes at 90-degree angles',
-    price: 8.99,
-    image: '/images/products/pipe-fittings-elbow.jpg',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'plumbing-products',
-    brand: 'Generic',
+    brand: 'TUF-FIX',
     inStock: true,
     featured: false,
     specifications: {
@@ -386,10 +370,9 @@ export const mockProducts: Product[] = [
     id: '17',
     name: 'Ball Valve Brass 1/2 inch',
     description: 'Brass ball valve for water control in plumbing systems',
-    price: 12.99,
-    image: '/images/products/ball-valve-brass.jpg',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'plumbing-products',
-    brand: 'Generic',
+    brand: 'TUF-FIX',
     inStock: true,
     featured: false,
     specifications: {
@@ -405,12 +388,11 @@ export const mockProducts: Product[] = [
     id: '18',
     name: 'MIG Welding Machine 200A',
     description: 'Professional MIG welding machine for metal fabrication and repair work',
-    price: 799.99,
-    image: '/images/products/mig-welder-200a.jpg',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop&crop=center',
     category: 'welding-products',
-    brand: 'Generic',
+    brand: 'STUD',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Current': '200A',
       'Voltage': '220V',
@@ -422,10 +404,9 @@ export const mockProducts: Product[] = [
     id: '19',
     name: 'Welding Helmet Auto-Darkening',
     description: 'Auto-darkening welding helmet with adjustable shade control',
-    price: 149.99,
-    image: '/images/products/welding-helmet-auto.jpg',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop&crop=center',
     category: 'welding-products',
-    brand: 'Generic',
+    brand: 'STUD',
     inStock: true,
     featured: false,
     specifications: {
@@ -439,10 +420,9 @@ export const mockProducts: Product[] = [
     id: '20',
     name: 'Welding Torch TIG',
     description: 'Professional TIG welding torch for precision welding applications',
-    price: 89.99,
-    image: '/images/products/tig-torch.jpg',
+    image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=300&fit=crop&crop=center',
     category: 'welding-products',
-    brand: 'Generic',
+    brand: 'STUD',
     inStock: true,
     featured: false,
     specifications: {
@@ -458,10 +438,9 @@ export const mockProducts: Product[] = [
     id: '21',
     name: 'Industrial Adhesive Epoxy 500ml',
     description: 'High-strength epoxy adhesive for bonding metal, concrete, and composites',
-    price: 24.99,
-    image: '/images/products/epoxy-adhesive.jpg',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=300&fit=crop&crop=center',
     category: 'adhesives-lubricants',
-    brand: 'Generic',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -475,10 +454,9 @@ export const mockProducts: Product[] = [
     id: '22',
     name: 'Multi-Purpose Lubricant Spray',
     description: 'Penetrating lubricant for loosening stuck parts and preventing corrosion',
-    price: 9.99,
-    image: '/images/products/lubricant-spray.jpg',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=300&fit=crop&crop=center',
     category: 'adhesives-lubricants',
-    brand: 'Generic',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -494,12 +472,11 @@ export const mockProducts: Product[] = [
     id: '23',
     name: 'Bathroom Faucet Chrome Finish',
     description: 'Modern bathroom faucet with chrome finish and ceramic cartridge',
-    price: 89.99,
-    image: '/images/products/bathroom-faucet-chrome.jpg',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'hardware-sanitary',
-    brand: 'Generic',
+    brand: 'RIDGID HAND TOOLS',
     inStock: true,
-    featured: true,
+    featured: false,
     specifications: {
       'Finish': 'Chrome',
       'Cartridge': 'Ceramic',
@@ -511,10 +488,9 @@ export const mockProducts: Product[] = [
     id: '24',
     name: 'Shower System Rain Head',
     description: 'Complete shower system with rain head and hand shower',
-    price: 199.99,
-    image: '/images/products/shower-system-rain.jpg',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'hardware-sanitary',
-    brand: 'Generic',
+    brand: 'RIDGID HAND TOOLS',
     inStock: true,
     featured: false,
     specifications: {
@@ -528,10 +504,9 @@ export const mockProducts: Product[] = [
     id: '25',
     name: 'Kitchen Sink Stainless Steel',
     description: 'Double bowl stainless steel kitchen sink with sound dampening',
-    price: 159.99,
-    image: '/images/products/kitchen-sink-steel.jpg',
+    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop&crop=center',
     category: 'hardware-sanitary',
-    brand: 'Generic',
+    brand: 'RIDGID HAND TOOLS',
     inStock: true,
     featured: false,
     specifications: {
@@ -547,10 +522,9 @@ export const mockProducts: Product[] = [
     id: '26',
     name: 'Interior Paint Primer 4L',
     description: 'High-quality primer for interior walls and ceilings',
-    price: 34.99,
-    image: '/images/products/interior-primer-4l.jpg',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=300&fit=crop&crop=center',
     category: 'paint-supplies',
-    brand: 'Generic',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -564,10 +538,9 @@ export const mockProducts: Product[] = [
     id: '27',
     name: 'Paint Brush Set Professional',
     description: 'Professional paint brush set for various painting applications',
-    price: 29.99,
-    image: '/images/products/paint-brush-set.jpg',
+    image: 'https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&h=300&fit=crop&crop=center',
     category: 'paint-supplies',
-    brand: 'Generic',
+    brand: 'PREDATOR',
     inStock: true,
     featured: false,
     specifications: {
@@ -583,10 +556,9 @@ export const mockProducts: Product[] = [
     id: '28',
     name: 'Electrical Cable 2.5mm² 100m',
     description: 'PVC insulated electrical cable for domestic and commercial wiring',
-    price: 89.99,
-    image: '/images/products/electrical-cable-2-5mm.jpg',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'electrical-products',
-    brand: 'Generic',
+    brand: 'SPIT',
     inStock: true,
     featured: false,
     specifications: {
@@ -600,10 +572,9 @@ export const mockProducts: Product[] = [
     id: '29',
     name: 'Circuit Breaker MCB 20A',
     description: 'Miniature circuit breaker for electrical protection',
-    price: 15.99,
-    image: '/images/products/mcb-20a.jpg',
+    image: 'https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=400&h=300&fit=crop&crop=center',
     category: 'electrical-products',
-    brand: 'Generic',
+    brand: 'SPIT',
     inStock: true,
     featured: false,
     specifications: {
@@ -619,10 +590,9 @@ export const mockProducts: Product[] = [
     id: '30',
     name: 'Waterproof Membrane 20kg',
     description: 'Liquid waterproofing membrane for roofs and foundations',
-    price: 79.99,
-    image: '/images/products/waterproof-membrane-20kg.jpg',
+    image: 'https://images.unsplash.com/photo-1572981779307-38b8cabb2407?w=400&h=300&fit=crop&crop=center',
     category: 'waterproofing-products',
-    brand: 'Generic',
+    brand: 'SIKA',
     inStock: true,
     featured: false,
     specifications: {
@@ -637,70 +607,102 @@ export const mockProducts: Product[] = [
 export const mockBrands: Brand[] = [
   {
     id: '1',
-    name: 'Bosch',
-    logo: 'https://via.placeholder.com/200x100/ffffff/ff6b35?text=BOSCH',
+    name: 'BOSCH',
+    logo: '/images/brands/Bosch-Logo.webp',
     description: 'Leading manufacturer of power tools and accessories',
     website: 'https://www.bosch.com',
-    featured: true
+    featured: false
   },
   {
     id: '2',
-    name: 'Stanley',
-    logo: 'https://via.placeholder.com/200x100/ffffff/4a90e2?text=STANLEY',
+    name: 'STANLEY',
+    logo: '/images/brands/stanley-logo.webp',
     description: 'Trusted hand tools and storage solutions',
     website: 'https://www.stanley.com',
-    featured: true
+    featured: false
   },
   {
     id: '3',
-    name: 'DeWalt',
-    logo: 'https://via.placeholder.com/200x100/ffffff/f5a623?text=DEWALT',
-    description: 'Professional power tools and accessories',
-    website: 'https://www.dewalt.com',
-    featured: true
+    name: 'TUF-FIX',
+    logo: '/images/brands/tuf.webp',
+    description: 'Professional fastening and anchoring solutions',
+    website: 'https://www.tuf-fix.com',
+    featured: false
   },
   {
     id: '4',
-    name: 'Makita',
-    logo: 'https://via.placeholder.com/200x100/ffffff/7ed321?text=MAKITA',
-    description: 'Innovative power tools for professionals',
-    website: 'https://www.makita.com',
-    featured: true
+    name: 'SIKA',
+    logo: '/images/brands/sika.webp',
+    description: 'Construction chemicals and waterproofing solutions',
+    website: 'https://www.sika.com',
+    featured: false
   },
   {
     id: '5',
-    name: '3M',
-    logo: 'https://via.placeholder.com/200x100/ffffff/d0021b?text=3M',
-    description: 'Safety and industrial products',
-    website: 'https://www.3m.com',
-    featured: true
+    name: 'RIDGID HAND TOOLS',
+    logo: '/images/brands/ridgid.webp',
+    description: 'Professional grade hand tools and equipment',
+    website: 'https://www.ridgid.com',
+    featured: false
+  },
+  {
+    id: '6',
+    name: 'PREDATOR',
+    logo: '/images/brands/PREDATOR.jpg',
+    description: 'High-performance power tools and generators',
+    website: 'https://www.predatortools.com',
+    featured: false
+  },
+  {
+    id: '7',
+    name: 'ROYAL FANS',
+    logo: '/images/brands/Royal-2.webp',
+    description: 'Premium ventilation and cooling solutions',
+    website: 'https://www.royalfans.com',
+    featured: false
+  },
+  {
+    id: '8',
+    name: 'EZLIFT',
+    logo: '/images/brands/ezlift-img.jpg',
+    description: 'Material handling and lifting equipment',
+    website: 'https://www.ezlift.com',
+    featured: false
+  },
+  {
+    id: '9',
+    name: 'SPIT',
+    logo: '/images/brands/spit-logo.png',
+    description: 'Fastening technology and construction tools',
+    website: 'https://www.spit.com',
+    featured: false
+  },
+  {
+    id: '10',
+    name: 'STUD',
+    logo: '/images/brands/stud.png',
+    description: 'Welding equipment and metal fabrication tools',
+    website: 'https://www.stud.com',
+    featured: false
   }
 ];
 
 export const mockHeroSlides: HeroSlide[] = [
   {
     id: '1',
-    title: 'PRESENTING BOSCH PROFESSIONAL',
+    title: 'Bosch Professional Solutions',
     subtitle: 'Professional grade power tools including the GBH 5-40 DCE SDS-MAX Rotary Hammer with vibration control',
-    image: 'https://via.placeholder.com/1200x600/ff6b35/ffffff?text=BOSCH+PROFESSIONAL+TOOLS',
+    image: '/images/slider/bosch.webp',
     ctaText: 'View Product',
     ctaLink: '/products/1'
   },
   {
     id: '2',
-    title: 'SAFETY FIRST SOLUTIONS',
-    subtitle: 'Complete range of personal protective equipment and safety products for construction professionals',
-    image: 'https://via.placeholder.com/1200x600/f5a623/ffffff?text=SAFETY+FIRST+SOLUTIONS',
-    ctaText: 'Browse Safety Products',
-    ctaLink: '/categories/safety-products'
-  },
-  {
-    id: '3',
-    title: 'COMPREHENSIVE BUILDING SUPPLIES',
-    subtitle: 'From power tools to plumbing, welding to electrical - everything you need for construction projects',
-    image: 'https://via.placeholder.com/1200x600/7ed321/ffffff?text=COMPREHENSIVE+BUILDING+SUPPLIES',
-    ctaText: 'View All Categories',
-    ctaLink: '/categories'
+    title: 'Power and Strength',
+    subtitle: 'Trusted Stanley hand tools and storage solutions for professional construction and industrial applications',
+    image: '/images/slider/stanley.jpg',
+    ctaText: 'Browse Hand Tools',
+    ctaLink: '/categories/hand-tools'
   }
 ];
 
@@ -732,20 +734,14 @@ export const mockFeatures: Feature[] = [
 ];
 
 export const mockSiteConfig: SiteConfig = {
-  siteName: 'Building Material Supplier',
-  tagline: 'Your Complete Building Materials Solution',
-  logo: '/images/logo.svg',
+  siteName: 'RaVenisa',
+  tagline: 'BUILT TO LAST, DELIVERED FAST!',
+  logo: '/images/logo.png',
   contactInfo: {
-    phone: '+971 4 2243449',
-    email: 'info@buildingmaterialsupplier.me',
+    phone: '+971 585380684',
+    email: 'sales@ravenisa.co',
     address: 'Dubai, United Arab Emirates',
     workingHours: 'Mon-Sat: 8AM-6PM'
-  },
-  socialLinks: {
-    facebook: 'https://facebook.com/buildingmaterialsupplier',
-    twitter: 'https://twitter.com/buildingmaterialsupplier',
-    instagram: 'https://instagram.com/buildingmaterialsupplier',
-    linkedin: 'https://linkedin.com/company/buildingmaterialsupplier'
   }
 };
 

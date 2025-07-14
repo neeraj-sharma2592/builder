@@ -85,7 +85,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
         <ProductBrand>{product.brand}</ProductBrand>
         <ProductTitle>{product.name}</ProductTitle>
         <ProductDescription>{product.description}</ProductDescription>
-        <ProductPrice>AED {product.price.toFixed(2)}</ProductPrice>
+        {product.price && (
+          <ProductPrice>AED {product.price.toFixed(2)}</ProductPrice>
+        )}
         <StockStatus inStock={product.inStock}>
           {product.inStock ? 'In Stock' : 'Out of Stock'}
         </StockStatus>

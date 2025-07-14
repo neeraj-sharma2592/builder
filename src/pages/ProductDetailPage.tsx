@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import styled from 'styled-components';
 import { motion } from 'framer-motion';
-import { ArrowLeft, ShoppingCart, Heart, Share2, Check, Star } from 'lucide-react';
+import { ArrowLeft, Heart, Share2, Check, Star } from 'lucide-react';
 import { useQuery } from '@tanstack/react-query';
 import { mockApi } from '../services/mockApi';
 import { Button } from '../components/common/Button';
@@ -304,7 +304,9 @@ const ProductDetailPage: React.FC = () => {
               <span style={{ marginLeft: '0.5rem', color: '#666' }}>(4.8)</span>
             </Rating>
 
-            <Price>AED {product.price.toFixed(2)}</Price>
+            {product.price && (
+              <Price>AED {product.price.toFixed(2)}</Price>
+            )}
 
             <Description>{product.description}</Description>
 
@@ -314,14 +316,6 @@ const ProductDetailPage: React.FC = () => {
             </StockStatus>
 
             <ActionsContainer>
-              <Button 
-                variant="primary" 
-                style={{ flex: 1 }}
-                disabled={!product.inStock}
-              >
-                <ShoppingCart size={20} />
-                Add to Cart
-              </Button>
               <IconButton whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
                 <Heart size={20} />
               </IconButton>

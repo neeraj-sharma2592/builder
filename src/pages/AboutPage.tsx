@@ -144,66 +144,6 @@ const ValueCard = styled.div`
   }
 `;
 
-const TeamSection = styled.div`
-  background: ${({ theme }) => theme.colors.surface};
-  padding: ${({ theme }) => theme.spacing.xxl} 0;
-  
-  h2 {
-    font-size: ${({ theme }) => theme.fontSizes.xxl};
-    font-weight: 700;
-    text-align: center;
-    margin-bottom: ${({ theme }) => theme.spacing.lg};
-    color: ${({ theme }) => theme.colors.text};
-  }
-  
-  p {
-    font-size: ${({ theme }) => theme.fontSizes.lg};
-    color: ${({ theme }) => theme.colors.textSecondary};
-    text-align: center;
-    max-width: 600px;
-    margin: 0 auto ${({ theme }) => theme.spacing.xl};
-    line-height: 1.7;
-  }
-`;
-
-const TeamGrid = styled.div`
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: ${({ theme }) => theme.spacing.lg};
-`;
-
-const TeamMember = styled.div`
-  text-align: center;
-  
-  .avatar {
-    width: 150px;
-    height: 150px;
-    border-radius: ${({ theme }) => theme.borderRadius.full};
-    object-fit: cover;
-    margin: 0 auto ${({ theme }) => theme.spacing.md};
-    border: 4px solid ${({ theme }) => theme.colors.primary};
-  }
-  
-  h4 {
-    font-size: ${({ theme }) => theme.fontSizes.lg};
-    font-weight: 600;
-    margin-bottom: ${({ theme }) => theme.spacing.xs};
-    color: ${({ theme }) => theme.colors.text};
-  }
-  
-  .role {
-    color: ${({ theme }) => theme.colors.primary};
-    font-weight: 500;
-    margin-bottom: ${({ theme }) => theme.spacing.sm};
-  }
-  
-  p {
-    color: ${({ theme }) => theme.colors.textSecondary};
-    font-size: ${({ theme }) => theme.fontSizes.sm};
-    line-height: 1.6;
-  }
-`;
-
 const CTASection = styled.div`
   text-align: center;
   padding: ${({ theme }) => theme.spacing.xxl} 0;
@@ -231,8 +171,7 @@ export const AboutPage: React.FC = () => {
   const stats = [
     { number: '15+', label: 'Years of Experience' },
     { number: '500+', label: 'Happy Clients' },
-    { number: '1000+', label: 'Projects Completed' },
-    { number: '50+', label: 'Expert Team Members' }
+    { number: '1000+', label: 'Projects Completed' }
   ];
 
   const values = [
@@ -258,38 +197,11 @@ export const AboutPage: React.FC = () => {
     }
   ];
 
-  const teamMembers = [
-    {
-      name: 'Ahmed Al-Mansouri',
-      role: 'CEO & Founder',
-      avatar: '/images/team/ceo.jpg',
-      description: 'Leading the company with over 20 years of experience in the construction industry.'
-    },
-    {
-      name: 'Sarah Johnson',
-      role: 'Operations Manager',
-      avatar: '/images/team/ops-manager.jpg',
-      description: 'Ensuring smooth operations and exceptional customer service across all departments.'
-    },
-    {
-      name: 'Mohammed Hassan',
-      role: 'Technical Director',
-      avatar: '/images/team/tech-director.jpg',
-      description: 'Expert in construction materials with deep knowledge of industry standards and innovations.'
-    },
-    {
-      name: 'Lisa Chen',
-      role: 'Sales Manager',
-      avatar: '/images/team/sales-manager.jpg',
-      description: 'Building strong relationships with clients and helping them find the right solutions.'
-    }
-  ];
-
   return (
     <>
       <PageHeader>
         <Container>
-          <PageTitle>About {siteConfig?.siteName || 'APEX Gulf Building'}</PageTitle>
+          <PageTitle>About {siteConfig?.siteName || 'RaVenisa'}</PageTitle>
           <PageSubtitle>
             {siteConfig?.tagline || 'Premium Construction Material Hub in Dubai'}
           </PageSubtitle>
@@ -302,7 +214,7 @@ export const AboutPage: React.FC = () => {
             <StoryContent>
               <h2>Our Story</h2>
               <p>
-                Founded in 2008, APEX Gulf Building has grown from a small local supplier 
+                Founded in 2008, RaVenisa has grown from a small local supplier 
                 to one of the leading building material distributors in the UAE. Our journey 
                 began with a simple mission: to provide construction professionals with access 
                 to the highest quality materials and tools from trusted global brands.
@@ -320,7 +232,7 @@ export const AboutPage: React.FC = () => {
             </StoryContent>
             <StoryImage 
               src="/images/about-story.jpg" 
-              alt="APEX Gulf Building warehouse"
+              alt="RaVenisa warehouse"
               onError={(e) => {
                 e.currentTarget.src = '/images/placeholder-about.jpg';
               }}
@@ -363,33 +275,6 @@ export const AboutPage: React.FC = () => {
         </Container>
       </Section>
 
-      <TeamSection>
-        <Container>
-          <h2>Meet Our Team</h2>
-          <p>
-            Our experienced team of professionals is dedicated to providing you with 
-            expert advice, quality products, and exceptional service.
-          </p>
-          <TeamGrid>
-            {teamMembers.map((member, index) => (
-              <TeamMember key={index}>
-                <img 
-                  className="avatar"
-                  src={member.avatar} 
-                  alt={member.name}
-                  onError={(e) => {
-                    e.currentTarget.src = '/images/placeholder-avatar.jpg';
-                  }}
-                />
-                <h4>{member.name}</h4>
-                <div className="role">{member.role}</div>
-                <p>{member.description}</p>
-              </TeamMember>
-            ))}
-          </TeamGrid>
-        </Container>
-      </TeamSection>
-
       <Section>
         <Container>
           <CTASection>
@@ -401,9 +286,6 @@ export const AboutPage: React.FC = () => {
             <FlexBox justify="center" gap="1rem">
               <Button variant="primary" size="lg">
                 Contact Us Today
-              </Button>
-              <Button variant="outline" size="lg">
-                Request Quote
               </Button>
             </FlexBox>
           </CTASection>
