@@ -31,12 +31,6 @@ const CategoryDescription = styled.p`
   line-height: 1.5;
 `;
 
-const ProductCount = styled.div`
-  font-size: ${({ theme }) => theme.fontSizes.sm};
-  color: ${({ theme }) => theme.colors.primary};
-  font-weight: 500;
-`;
-
 interface CategoryCardProps {
   category: Category;
   onClick: (slug: string) => void;
@@ -65,7 +59,6 @@ export const CategoryCard: React.FC<CategoryCardProps> = ({ category, onClick })
         />
         <CategoryTitle>{category.name}</CategoryTitle>
         <CategoryDescription>{category.description}</CategoryDescription>
-        <ProductCount>{category.productCount} Products</ProductCount>
       </Card>
     </CategoryCardContainer>
   );
