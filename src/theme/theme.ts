@@ -68,9 +68,9 @@ export interface Theme {
 
 export const lightTheme: Theme = {
   colors: {
-    primary: '#FF6B35',
-    primaryDark: '#E55A2B',
-    secondary: '#2563EB',
+    primary: '#3B82F6',
+    primaryDark: '#2563EB',
+    secondary: '#1E40AF',
     accent: '#10B981',
     background: '#FFFFFF',
     surface: '#F8FAFC',
